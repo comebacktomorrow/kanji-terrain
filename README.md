@@ -35,7 +35,7 @@ It has 21 kinds of link, about 440,000 in all for a full WaniKani account:
 | **They sound alike** | the same reading, readings a kana apart, the same sound-giving part |
 | **They mean nearly the same** | a shared answer, near-synonyms, opposites, meanings a language model finds close |
 | **They are built from each other** | a kanji and its parts, two words with the same kanji |
-| **They are versions of one word** | transitive and intransitive pairs, the same word in different kanji, a noun and its する verb |
+| **They are versions of one word** | verb pairs (transitive and intransitive), the same word in different kanji, a noun and its する verb |
 
 It also holds:
 
