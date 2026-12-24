@@ -1,0 +1,18 @@
+{
+ "bge-small-jmdict": {
+  "about": "The small model the public app can carry: trained on JMdict's glosses only.",
+  "train": {
+   "base": "dist/distil/base/bge-small-en-v1.5", "run": "dist/distil/runs/bge-small-jmdict",
+   "epochs": 10, "lr_encoder": 0.0002, "dropout": 0.0, "keep_epochs": 1,
+   "exclude_source": ["typo"], "only_listed_in": "jmdict"
+  }
+ },
+ "bge-small-v2": {
+  "about": "The small model on Dave's phone: every real string, WaniKani's and the test split included. Private.",
+  "train": {
+   "base": "dist/distil/base/bge-small-en-v1.5", "run": "dist/distil/runs/bge-small-ship",
+   "epochs": 10, "lr_encoder": 0.0002, "dropout": 0.0, "keep_epochs": 1,
+   "exclude_source": ["typo"], "ship": true
+  }
+ }
+}

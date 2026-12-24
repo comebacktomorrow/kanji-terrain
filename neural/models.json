@@ -1,0 +1,142 @@
+{
+  "about": "The embedding models T4a compares (neural/README.md), each pinned to a repository revision and the sha256 of every file it reads. `python -m neural fetch` downloads them into sources/models/<key>/ (gitignored) and pins any hash still empty. A configuration is a model and the text put before each string; the benchmark compares configurations, and the file's vectors come from one of them.",
+  "models": {
+    "bge-small-en-v1.5": {
+      "name": "BGE small English v1.5 (BAAI)",
+      "repo": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "licence": "MIT, declared in the model card's metadata at this revision; the repository has no LICENSE file",
+      "licence_checked": "2026-09-25",
+      "languages": "English",
+      "parameters": "33M",
+      "files": {
+        "onnx/model.onnx": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+        "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+      },
+      "onnx": "onnx/model.onnx",
+      "tokenizer": "tokenizer.json",
+      "pooling": "cls",
+      "max_tokens": 512,
+      "dimensions": 384
+    },
+    "all-minilm-l6-v2": {
+      "name": "all-MiniLM-L6-v2 (sentence-transformers)",
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "licence": "Apache 2.0, declared in the model card's metadata at this revision; the repository has no LICENSE file",
+      "licence_checked": "2026-09-25",
+      "languages": "English",
+      "parameters": "23M",
+      "files": {
+        "onnx/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+      },
+      "onnx": "onnx/model.onnx",
+      "tokenizer": "tokenizer.json",
+      "pooling": "mean",
+      "max_tokens": 256,
+      "dimensions": 384
+    },
+    "bge-m3": {
+      "name": "BGE-M3 (BAAI), dense embeddings",
+      "repo": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "licence": "MIT, declared in the model card's metadata at this revision; the repository has no LICENSE file",
+      "licence_checked": "2026-09-25",
+      "languages": "100+",
+      "parameters": "567M (XLM-RoBERTa large; from the size of its fp32 ONNX weights)",
+      "files": {
+        "onnx/model.onnx": "f84251230831afb359ab26d9fd37d5936d4d9bb5d1d5410e66442f630f24435b",
+        "onnx/model.onnx_data": "1eebfb28493f67bba03ce0ef64bfdc7fc5a3bd9d7493f818bb1d78cd798416b4",
+        "onnx/Constant_7_attr__value": "cdf16f72c5d07b36484056e601ed9687f78477e5d85cee85a34f2406b7fb5906",
+        "onnx/tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790"
+      },
+      "onnx": "onnx/model.onnx",
+      "tokenizer": "onnx/tokenizer.json",
+      "pooling": "cls",
+      "max_tokens": 8192,
+      "dimensions": 1024
+    },
+    "qwen3-embedding-0.6b": {
+      "name": "Qwen3-Embedding-0.6B (Qwen), as onnx-community's ONNX export",
+      "repo": "onnx-community/Qwen3-Embedding-0.6B-ONNX",
+      "revision": "c25a394dd583836952667c12f008335071b3f43d",
+      "base_model": {
+        "repo": "Qwen/Qwen3-Embedding-0.6B",
+        "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+      },
+      "licence": "Apache 2.0, declared in the base model's card at its pinned revision. The export's own card declares none and has no LICENSE file; as a conversion of the base model's weights it is under the base model's licence",
+      "licence_checked": "2026-09-25",
+      "languages": "100+",
+      "parameters": "596M",
+      "files": {
+        "onnx/model.onnx": "bf27b2f3f9ef9c32ca337d75b361fa99439deaeaefe82e4701b2dbd8439197cc",
+        "onnx/model.onnx_data": "f0a61604465929a27e68aa6217c8c89ec6186572f0209fdb7711adda48a9b9a9",
+        "tokenizer.json": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+      },
+      "onnx": "onnx/model.onnx",
+      "tokenizer": "tokenizer.json",
+      "pooling": "last_token",
+      "max_tokens": 8192,
+      "dimensions": 1024
+    },
+    "embeddinggemma-2": {
+      "name": "EmbeddingGemma 2 (Google DeepMind), text model only, as onnx-community's ONNX export",
+      "repo": "onnx-community/embeddinggemma-2-ONNX",
+      "revision": "daa72c51243991dfcaf9f9137d2c573d8f7790c0",
+      "base_model": {
+        "repo": "google/embeddinggemma-2",
+        "revision": "914f7f89142e33e77833254d9c9b90c3cef7303b"
+      },
+      "licence": "Apache 2.0, declared in the base model's card at its pinned revision; the export is a conversion of the base model's weights",
+      "licence_checked": "2026-10-09",
+      "languages": "100+",
+      "parameters": "270M (the text model: 130M transformer and 140M embedder; the vision and audio encoders are separate graphs and not used)",
+      "files": {
+        "onnx/model.onnx": "bc47de15f81208a5c99e5ab10f746d5e33b51ea228b7dc0bef9c133a94f1c1c3",
+        "onnx/model.onnx_data": "9fd452bfc6916e5a92f080f8dada35598ca4512b21c65897d4c5974d5f9630a2",
+        "tokenizer.json": "4d777ef5bdc1aa36227abdfb77c3e49e7b9c892d16e1b6bda41c393504828be4"
+      },
+      "onnx": "onnx/model.onnx",
+      "tokenizer": "tokenizer.json",
+      "pooling": "mean",
+      "max_tokens": 8192,
+      "dimensions": 768
+    }
+  },
+  "configurations": {
+    "bge-small-en-v1.5": {
+      "model": "bge-small-en-v1.5",
+      "prefix": ""
+    },
+    "all-minilm-l6-v2": {
+      "model": "all-minilm-l6-v2",
+      "prefix": ""
+    },
+    "bge-m3": {
+      "model": "bge-m3",
+      "prefix": ""
+    },
+    "qwen3-embedding-0.6b": {
+      "model": "qwen3-embedding-0.6b",
+      "prefix": ""
+    },
+    "qwen3-embedding-0.6b-instruct": {
+      "model": "qwen3-embedding-0.6b",
+      "prefix": "Instruct: Given an English word or short phrase, retrieve English words and phrases that mean the same or nearly the same\nQuery:"
+    },
+    "embeddinggemma-2": {
+      "model": "embeddinggemma-2",
+      "prefix": ""
+    },
+    "embeddinggemma-2-similarity": {
+      "model": "embeddinggemma-2",
+      "prefix": "task: sentence similarity | query: "
+    },
+    "embeddinggemma-2-similarity-256": {
+      "model": "embeddinggemma-2",
+      "prefix": "task: sentence similarity | query: ",
+      "dimensions": 256
+    }
+  }
+}

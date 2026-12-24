@@ -1,0 +1,155 @@
+{
+  "info": {
+    "terrain": "v1-4292c6d63167",
+    "near_pairs_available": 29824,
+    "same_subject_pairs_available": 91536,
+    "jmdict_senses": 12204,
+    "jmdict": "3.6.2+20260921173324"
+  },
+  "results": [
+    {
+      "configuration": "embeddinggemma-2",
+      "model": "embeddinggemma-2",
+      "parameters": "270M (the text model: 130M transformer and 140M embedder; the vision and audio encoders are separate graphs and not used)",
+      "auc_near_far": 0.8951,
+      "auc_same_subject_far": 0.9043,
+      "typo_at_or_above_near_median": 0.705,
+      "antonym_at_or_above_near_median": 0.2196,
+      "quantiles": {
+        "near": [
+          0.735,
+          0.7839,
+          0.821,
+          0.8605,
+          0.9233
+        ],
+        "far": [
+          0.6519,
+          0.7035,
+          0.7356,
+          0.7669,
+          0.8046
+        ],
+        "same_subject": [
+          0.731,
+          0.7913,
+          0.8392,
+          0.8914,
+          0.9615
+        ],
+        "antonym": [
+          0.7217,
+          0.7611,
+          0.7891,
+          0.8159,
+          0.8721
+        ],
+        "typo": [
+          0.7651,
+          0.813,
+          0.8526,
+          0.8996,
+          0.9595
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0076
+    },
+    {
+      "configuration": "embeddinggemma-2-similarity",
+      "model": "embeddinggemma-2",
+      "parameters": "270M (the text model: 130M transformer and 140M embedder; the vision and audio encoders are separate graphs and not used)",
+      "auc_near_far": 0.9486,
+      "auc_same_subject_far": 0.9497,
+      "typo_at_or_above_near_median": 0.674,
+      "antonym_at_or_above_near_median": 0.0972,
+      "quantiles": {
+        "near": [
+          0.8349,
+          0.8648,
+          0.89,
+          0.9203,
+          0.9609
+        ],
+        "far": [
+          0.7916,
+          0.8109,
+          0.8241,
+          0.8365,
+          0.8599
+        ],
+        "same_subject": [
+          0.8343,
+          0.8697,
+          0.9029,
+          0.9418,
+          0.9837
+        ],
+        "antonym": [
+          0.8056,
+          0.8295,
+          0.8475,
+          0.8673,
+          0.9086
+        ],
+        "typo": [
+          0.8582,
+          0.882,
+          0.9088,
+          0.9458,
+          0.9766
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0155
+    },
+    {
+      "configuration": "embeddinggemma-2-similarity-256",
+      "model": "embeddinggemma-2",
+      "parameters": "270M (the text model: 130M transformer and 140M embedder; the vision and audio encoders are separate graphs and not used)",
+      "auc_near_far": 0.9433,
+      "auc_same_subject_far": 0.9496,
+      "typo_at_or_above_near_median": 0.649,
+      "antonym_at_or_above_near_median": 0.1037,
+      "quantiles": {
+        "near": [
+          0.8397,
+          0.8701,
+          0.8964,
+          0.9248,
+          0.963
+        ],
+        "far": [
+          0.7918,
+          0.814,
+          0.8287,
+          0.8438,
+          0.8678
+        ],
+        "same_subject": [
+          0.8393,
+          0.8776,
+          0.9092,
+          0.9459,
+          0.9849
+        ],
+        "antonym": [
+          0.809,
+          0.8344,
+          0.8551,
+          0.8755,
+          0.9134
+        ],
+        "typo": [
+          0.861,
+          0.8866,
+          0.9135,
+          0.949,
+          0.9778
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0174
+    }
+  ]
+}

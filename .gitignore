@@ -1,0 +1,9 @@
+dist/
+sources/
+made.lock.json
+*.sqlite
+*.db
+__pycache__/
+.venv/
+node_modules/
+.DS_Store

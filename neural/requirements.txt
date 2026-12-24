@@ -1,0 +1,9 @@
+# What `python -m neural fetch | embed | embed-strings | verify | benchmark` needs, pinned to the
+# versions that made the vectors file (its recipe records them too). A different version is a
+# different recipe: rerun `verify` against the pinned vectors file before trusting it.
+numpy==2.5.3
+onnxruntime==1.30.0
+tokenizers==0.23.2
+flatbuffers==25.12.19
+packaging==26.3
+protobuf==7.36.2

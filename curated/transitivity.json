@@ -1,0 +1,8 @@
+{
+  "about": "Transitivity pairs that the shared-stem rule cannot see, because the kanji's reading changes from one word to the other (出: だ and で). Each pair is checked against WaniKani's data at every build; a pair that no longer checks out is left out and named in the manifest's notes. Proposed 2026-09-24 from the 37 candidates the rule turned down (README): these three are the only real pairs among them.",
+  "pairs": [
+    {"transitive": "出す", "intransitive": "出る"},
+    {"transitive": "入れる", "intransitive": "入る"},
+    {"transitive": "消す", "intransitive": "消える"}
+  ]
+}

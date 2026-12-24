@@ -1,0 +1,25 @@
+{
+  "about": "Pairs of kanji parts that look alike and that no whole-character source can compare, because at least one part of each pair is not a WaniKani kanji (T6-REPORT.md section 6, option A). The build adds each pair to similar_part, and so to similar_slot_part wherever two kanji have the two parts in the same slot. Parts are spelled as KanjiVG spells them. Each entry is checked at every build: both parts must occur in WaniKani kanji, and its example must be two WaniKani kanji with the two parts in the same slot. An entry that fails is named in the manifest's notes. The notes are ours. Drafted 2026-09-28 from the parts learners are known to confuse; reviewed and accepted by David the same day.",
+  "pairs": [
+    {"parts": ["氵", "冫"], "example": ["涼", "冷"], "note": "three drops on the left against two"},
+    {"parts": ["亻", "彳"], "example": ["住", "往"], "note": "one slanting stroke before the upright against two"},
+    {"parts": ["礻", "衤"], "example": ["福", "複"], "note": "衤 has one more short stroke at the lower right"},
+    {"parts": ["扌", "木"], "example": ["折", "析"], "note": "a hooked upright with a rising stroke against a trunk with two falling strokes"},
+    {"parts": ["宀", "冖"], "example": ["字", "写"], "note": "the roof has a dot on top; the cover has none"},
+    {"parts": ["宀", "穴"], "example": ["宇", "空"], "note": "穴 is the roof with two strokes under it"},
+    {"parts": ["疒", "广"], "example": ["病", "店"], "note": "疒 adds two ticks on the left"},
+    {"parts": ["厂", "广"], "example": ["圧", "広"], "note": "广 is 厂 with a dot on top"},
+    {"parts": ["尸", "戸"], "example": ["局", "房"], "note": "戸 adds a stroke over 尸"},
+    {"parts": ["攵", "夂"], "example": ["務", "路"], "note": "攵 starts with a short upright; 夂 starts with a bent stroke"},
+    {"parts": ["攵", "殳"], "example": ["攻", "投"], "note": "both on the right, both ending in crossing strokes"},
+    {"parts": ["戈", "弋"], "example": ["伐", "代"], "note": "弋 lacks 戈's left-falling stroke"},
+    {"parts": ["或", "咸"], "example": ["域", "減"], "note": "BRIEF.md T6's pair: a spear round 口; 咸 adds a cliff stroke"},
+    {"parts": ["廴", "⻌"], "example": ["延", "近"], "note": "both wrap round the lower left; ⻌ has the dot"},
+    {"parts": ["⻏", "卩"], "example": ["部", "印"], "note": "on the right: the ear-shaped 阝 against the seal 卩"},
+    {"parts": ["儿", "几"], "example": ["元", "冗"], "note": "legs against a table: 几 closes over the top"},
+    {"parts": ["匚", "匸"], "example": ["匠", "区"], "note": "the same box, open on the right; 匸's top stroke overhangs on the left"},
+    {"parts": ["艮", "良"], "example": ["根", "浪"], "note": "良 is 艮 with a dot on top"},
+    {"parts": ["竹", "艹"], "example": ["答", "花"], "note": "bamboo's two small tops against grass's crossing strokes"},
+    {"parts": ["⺤", "⺍"], "example": ["妥", "単"], "note": "three short strokes on top; ⺤ has a slanting stroke over them"}
+  ]
+}

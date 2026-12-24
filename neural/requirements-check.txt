@@ -1,0 +1,9 @@
+# Only `python -m neural check`: the reference implementation the small models are compared with.
+torch==2.14.0
+sentence-transformers==6.1.0
+transformers==5.19.0
+# EmbeddingGemma 2's processor loads its image side even for text (2026-10-09)
+pillow==12.3.0
+torchvision==0.29.0
+huggingface_hub==1.33.0
+safetensors==0.8.0

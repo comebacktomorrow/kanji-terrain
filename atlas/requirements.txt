@@ -1,0 +1,9 @@
+# What `python -m atlas cut | verify` needs, pinned to the versions that cut the pinned atlas
+# (its recipe records them too). A different version is a different recipe: t-SNE, the SVD, Ward
+# and Louvain are all run with a fixed seed, and a new library may still move every point.
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+networkx==3.7
+threadpoolctl==3.7.0
+joblib==1.6.0

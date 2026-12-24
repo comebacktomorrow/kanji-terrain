@@ -1,0 +1,24 @@
+#!/bin/sh
+# Build dist/terrain-<version>.sqlite and its manifest.
+#
+#   bin/build --api [--token-file FILE]   THE WAY TO BUILD: from WaniKani's API, by one command
+#                                         (T5): datasets, model, subjects, new vectors, build,
+#                                         tests, diff. The token: a read-only one (README.md),
+#                                         from WANIKANI_API_TOKEN or a file of mode 600.
+#   bin/build                             DEPRECATED (T5.1): from the SCRUBBED tsurukame cache,
+#   bin/build --cache PATH                the default one or another. Kept for the hermetic
+#                                         tests, the format fixture, and anyone without a token.
+#                                         It cannot hold what the fork drops (four parts of
+#                                         speech), so it does not give the API build's version.
+#
+# Never point it at a raw export: that holds the WaniKani token (BRIEF.md §5).
+set -eu
+cd "$(dirname "$0")/.."
+if [ "${1:-}" = "--api" ]; then
+  shift
+  exec python3 -m terrain.refresh "$@"
+fi
+echo "bin/build: building from the app's cache, which is deprecated; bin/build --api builds" \
+  "from WaniKani's API (README.md)." >&2
+python3 -m terrain fetch
+exec python3 -m terrain build "$@"

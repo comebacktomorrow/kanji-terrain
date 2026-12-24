@@ -1,0 +1,253 @@
+{
+  "seed": 20260925,
+  "info": {
+    "terrain": "v1-4292c6d63167",
+    "near_pairs_available": 29824,
+    "same_subject_pairs_available": 91536,
+    "jmdict_senses": 12204,
+    "jmdict": "3.6.2+20260921173324"
+  },
+  "chosen": "qwen3-embedding-0.6b-instruct",
+  "results": [
+    {
+      "configuration": "bge-small-en-v1.5",
+      "model": "bge-small-en-v1.5",
+      "parameters": "33M",
+      "auc_near_far": 0.8509,
+      "auc_same_subject_far": 0.8957,
+      "typo_at_or_above_near_median": 0.352,
+      "antonym_at_or_above_near_median": 0.3153,
+      "quantiles": {
+        "near": [
+          0.5551,
+          0.6398,
+          0.7049,
+          0.7759,
+          0.8759
+        ],
+        "far": [
+          0.4731,
+          0.5265,
+          0.5696,
+          0.6304,
+          0.7138
+        ],
+        "same_subject": [
+          0.5722,
+          0.6727,
+          0.7479,
+          0.8324,
+          0.942
+        ],
+        "antonym": [
+          0.5226,
+          0.5976,
+          0.6578,
+          0.7247,
+          0.8034
+        ],
+        "typo": [
+          0.5143,
+          0.5776,
+          0.644,
+          0.755,
+          0.8855
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0017
+    },
+    {
+      "configuration": "all-minilm-l6-v2",
+      "model": "all-minilm-l6-v2",
+      "parameters": "23M",
+      "auc_near_far": 0.8454,
+      "auc_same_subject_far": 0.8708,
+      "typo_at_or_above_near_median": 0.403,
+      "antonym_at_or_above_near_median": 0.4096,
+      "quantiles": {
+        "near": [
+          0.1979,
+          0.3093,
+          0.4157,
+          0.5445,
+          0.7433
+        ],
+        "far": [
+          0.0773,
+          0.1591,
+          0.2207,
+          0.2972,
+          0.4443
+        ],
+        "same_subject": [
+          0.19,
+          0.3388,
+          0.4777,
+          0.6498,
+          0.894
+        ],
+        "antonym": [
+          0.1763,
+          0.2881,
+          0.3779,
+          0.4892,
+          0.6852
+        ],
+        "typo": [
+          0.1807,
+          0.2601,
+          0.3548,
+          0.5687,
+          0.837
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0009
+    },
+    {
+      "configuration": "bge-m3",
+      "model": "bge-m3",
+      "parameters": "567M (XLM-RoBERTa large; from the size of its fp32 ONNX weights)",
+      "auc_near_far": 0.8394,
+      "auc_same_subject_far": 0.8901,
+      "typo_at_or_above_near_median": 0.655,
+      "antonym_at_or_above_near_median": 0.2289,
+      "quantiles": {
+        "near": [
+          0.482,
+          0.59,
+          0.6825,
+          0.7743,
+          0.8831
+        ],
+        "far": [
+          0.407,
+          0.464,
+          0.511,
+          0.5865,
+          0.6936
+        ],
+        "same_subject": [
+          0.5122,
+          0.6349,
+          0.7315,
+          0.8286,
+          0.9322
+        ],
+        "antonym": [
+          0.4708,
+          0.5322,
+          0.5977,
+          0.6758,
+          0.7721
+        ],
+        "typo": [
+          0.5257,
+          0.6395,
+          0.7331,
+          0.834,
+          0.9353
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0153
+    },
+    {
+      "configuration": "qwen3-embedding-0.6b",
+      "model": "qwen3-embedding-0.6b",
+      "parameters": "596M",
+      "auc_near_far": 0.8982,
+      "auc_same_subject_far": 0.8903,
+      "typo_at_or_above_near_median": 0.742,
+      "antonym_at_or_above_near_median": 0.2505,
+      "quantiles": {
+        "near": [
+          0.6042,
+          0.6766,
+          0.7316,
+          0.7898,
+          0.8792
+        ],
+        "far": [
+          0.5016,
+          0.5644,
+          0.6066,
+          0.6464,
+          0.7024
+        ],
+        "same_subject": [
+          0.5913,
+          0.6755,
+          0.7505,
+          0.8296,
+          0.928
+        ],
+        "antonym": [
+          0.5754,
+          0.6415,
+          0.686,
+          0.7318,
+          0.8206
+        ],
+        "typo": [
+          0.6479,
+          0.7289,
+          0.8091,
+          0.8741,
+          0.9401
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0223
+    },
+    {
+      "configuration": "qwen3-embedding-0.6b-instruct",
+      "model": "qwen3-embedding-0.6b",
+      "parameters": "596M",
+      "auc_near_far": 0.9466,
+      "auc_same_subject_far": 0.9537,
+      "typo_at_or_above_near_median": 0.58,
+      "antonym_at_or_above_near_median": 0.0446,
+      "quantiles": {
+        "near": [
+          0.4517,
+          0.576,
+          0.6781,
+          0.7807,
+          0.8963
+        ],
+        "far": [
+          0.2751,
+          0.3497,
+          0.4023,
+          0.4646,
+          0.566
+        ],
+        "same_subject": [
+          0.4572,
+          0.6024,
+          0.7216,
+          0.8334,
+          0.9503
+        ],
+        "antonym": [
+          0.3409,
+          0.4248,
+          0.4881,
+          0.5586,
+          0.6708
+        ],
+        "typo": [
+          0.4549,
+          0.5807,
+          0.7306,
+          0.8781,
+          0.959
+        ]
+      },
+      "strings": 12506,
+      "seconds_per_string": 0.0892
+    }
+  ]
+}

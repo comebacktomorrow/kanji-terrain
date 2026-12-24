@@ -1,0 +1,5 @@
+# What training a student and converting it for the phone needs (train.py, coreml.py,
+# package_model.py, teacher.py), at the versions that made the shipped models.
+-r ../requirements.txt
+-r ../requirements-check.txt
+coremltools==9.0
